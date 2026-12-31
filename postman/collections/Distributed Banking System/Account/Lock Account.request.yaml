@@ -1,0 +1,4 @@
+$kind: http-request
+method: PUT
+url: '{{base_url}}/api/v1/account/{{account_number}}/lock'
+order: 4000

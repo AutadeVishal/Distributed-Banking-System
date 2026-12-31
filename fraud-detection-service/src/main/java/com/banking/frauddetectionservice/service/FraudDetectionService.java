@@ -29,9 +29,9 @@ public class FraudDetectionService {
     private final RedisTemplate<String,String> redisTemplate;
     @Value("${fraud.max-transaction-per-minute}")
     private  int MAX_TRANSACTION_PER_MINUTE;
-    @Value("${fraud.suspicious_amount_multiplier}")
+    @Value("${fraud.suspicious-amount-multiplier}")
     private  BigDecimal SUSPICIOUS_AMOUNT_MULTIPLIER;
-    @Value("${fraud.max_balance_percentage}")
+    @Value("${fraud.max-balance-percentage}")
     private BigDecimal MAX_BALANCE_PERCENTAGE;
 
 

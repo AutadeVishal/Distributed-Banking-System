@@ -7,4 +7,4 @@ mvn -f notification-service/pom.xml package -DskipTests
 mvn -f api-gateway/pom.xml package -DskipTests
 
 docker compose build
-docker compose up
+docker compose up -d

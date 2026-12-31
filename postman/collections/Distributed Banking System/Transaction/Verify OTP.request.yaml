@@ -1,0 +1,7 @@
+$kind: http-request
+method: POST
+url: '{{base_url}}/api/v1/transaction/{{transaction_id}}/verify-otp?otp={{otp}}'
+order: 5000
+queryParams:
+  - key: otp
+    value: '{{otp}}'

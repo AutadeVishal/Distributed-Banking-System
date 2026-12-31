@@ -1,0 +1,17 @@
+$kind: http-request
+method: POST
+url: '{{base_url}}/api/v1/account'
+order: 1000
+headers:
+  Content-Type: application/json
+  Idempotency-Key: '{{$guid}}'
+body:
+  type: json
+  content: |-
+    {
+      "accountHolderName": "John Doe",
+      "email": "john.doe@example.com",
+      "phone": "9876543210",
+      "accountType": "SAVINGS",
+      "initialDeposit": 1000.00
+    }

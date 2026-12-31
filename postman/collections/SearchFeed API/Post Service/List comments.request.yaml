@@ -1,7 +1,0 @@
-$kind: http-request
-url: "{{baseUrl}}/api/v1/posts/{{postId}}/comments?page=0&size=20"
-method: GET
-queryParams:
-  page: "0"
-  size: "20"
-order: 6000

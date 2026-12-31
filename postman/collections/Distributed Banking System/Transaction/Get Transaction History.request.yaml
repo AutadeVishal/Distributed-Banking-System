@@ -1,0 +1,4 @@
+$kind: http-request
+method: GET
+url: '{{base_url}}/api/v1/transaction/account/history/{{account_number}}'
+order: 3000

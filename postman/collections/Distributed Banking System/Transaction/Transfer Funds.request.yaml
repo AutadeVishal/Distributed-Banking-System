@@ -1,0 +1,16 @@
+$kind: http-request
+method: POST
+url: '{{base_url}}/api/v1/transaction/transfer'
+order: 1000
+headers:
+  Content-Type: application/json
+  Idempotency-Key: '{{$guid}}'
+body:
+  type: json
+  content: |-
+    {
+      "senderAccountNumber": "{{account_number}}",
+      "receiverAccountNumber": "{{receiver_account_number}}",
+      "amount": 100.00,
+      "description": "Transfer"
+    }

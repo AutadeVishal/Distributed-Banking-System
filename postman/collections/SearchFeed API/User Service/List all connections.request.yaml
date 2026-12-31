@@ -1,4 +1,0 @@
-$kind: http-request
-url: "{{baseUrl}}/api/v1/users/{{userId}}/connections/all"
-method: GET
-order: 8000

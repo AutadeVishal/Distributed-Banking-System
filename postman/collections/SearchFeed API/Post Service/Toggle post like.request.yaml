@@ -1,4 +1,0 @@
-$kind: http-request
-url: "{{baseUrl}}/api/v1/posts/{{postId}}/likes"
-method: POST
-order: 4000
